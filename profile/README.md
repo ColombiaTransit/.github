@@ -24,7 +24,9 @@ The download links always give the latest version. The release notes of a feed m
 | Bucaramanga | [Only Metrolínea](https://github.com/ColombiaTransit/Gtfs-Bucaramanga) \* | [gtfs-bucaramanga.zip](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga.zip) |
 | Bucaramanga | [Only the city buses](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana) \* | [gtfs-bucaramanga-urbana.zip](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana/releases/latest/download/gtfs-bucaramanga-urbana.zip) |
 | Cali | [MIO](https://github.com/ColombiaTransit/gtfs-cali) | [gtfs.zip](https://github.com/ColombiaTransit/gtfs-cali/releases/latest/download/gtfs.zip) |
-| Cartagena | [Transcaribe](https://github.com/ColombiaTransit/gtfs-cartagena) | [Releases](https://github.com/ColombiaTransit/gtfs-cartagena/releases) |
+| Cartagena | [Transcaribe and the city buses in one feed](https://github.com/ColombiaTransit/gtfs-cartagena) \* | [gtfs-cartagena-metropolitana.zip](https://github.com/ColombiaTransit/gtfs-cartagena/releases/latest/download/gtfs-cartagena-metropolitana.zip) |
+| Cartagena | [Only Transcaribe](https://github.com/ColombiaTransit/gtfs-cartagena) \* | [transcaribe-gtfs.zip](https://github.com/ColombiaTransit/gtfs-cartagena/releases/latest/download/transcaribe-gtfs.zip) |
+| Cartagena | [Only the city buses](https://github.com/ColombiaTransit/gtfs-cartagena-urbanas) \* | [gtfs-cartagena-urbanas.zip](https://github.com/ColombiaTransit/gtfs-cartagena-urbanas/releases/latest/download/gtfs-cartagena-urbanas.zip) |
 | Chía | [Auto Servicio Chía, including routes to Bogotá](https://github.com/ColombiaTransit/gtfs-bogota-auto-servicio-chia) | [Releases](https://github.com/ColombiaTransit/gtfs-bogota-auto-servicio-chia/releases) |
 | Cúcuta | [City buses, also to Los Patios, Villa del Rosario and the border towns in Venezuela (incomplete)](https://github.com/ColombiaTransit/gtfs-cucuta) \* | [gtfs-cucuta.zip](https://github.com/ColombiaTransit/gtfs-cucuta/releases/latest/download/gtfs-cucuta.zip) |
 | Duitama and Sogamoso | [City buses](https://github.com/ColombiaTransit/gtfs-duitama-sogamoso) \* | [gtfs-duitama-sogamoso.zip](https://github.com/ColombiaTransit/gtfs-duitama-sogamoso/releases/latest/download/gtfs-duitama-sogamoso.zip) |
@@ -46,7 +48,7 @@ The download links always give the latest version. The release notes of a feed m
 | Valledupar | [City buses of SIVA](https://github.com/ColombiaTransit/gtfs-valledupar) \* | [gtfs-valledupar.zip](https://github.com/ColombiaTransit/gtfs-valledupar/releases/latest/download/gtfs-valledupar.zip) |
 | Yopal | [City buses](https://github.com/ColombiaTransit/gtfs-yopal) \* | [gtfs-yopal.zip](https://github.com/ColombiaTransit/gtfs-yopal/releases/latest/download/gtfs-yopal.zip) |
 
-**Barranquilla and Bucaramanga:** use either the combined feed or the separate ones. With both, every trip appears twice. The data of the Barranquilla city buses is for non-commercial use only, with credit to the Área Metropolitana de Barranquilla.
+**Barranquilla, Bucaramanga and Cartagena:** use either the combined feed or the separate ones. With both, every trip appears twice. The data of the Barranquilla city buses is for non-commercial use only, with credit to the Área Metropolitana de Barranquilla.
 
 **Santa Marta:** the same release also has `gtfs-santa-marta-planned.zip`, the planned network. We found no sign that it is running yet, so do not use it for passenger information.
 
