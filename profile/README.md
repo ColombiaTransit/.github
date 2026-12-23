@@ -46,6 +46,7 @@ The download links always give the latest version. The release notes of a feed m
 | Sincelejo | [Ruta del Corazón Verde](https://github.com/ColombiaTransit/gtfs-sincelejo) \* | [gtfs-sincelejo.zip](https://github.com/ColombiaTransit/gtfs-sincelejo/releases/latest/download/gtfs-sincelejo.zip) |
 | Tunja | [City buses of Mi Ruta](https://github.com/ColombiaTransit/gtfs-tunja) \* | [gtfs-tunja.zip](https://github.com/ColombiaTransit/gtfs-tunja/releases/latest/download/gtfs-tunja.zip) |
 | Valledupar | [City buses of SIVA](https://github.com/ColombiaTransit/gtfs-valledupar) \* | [gtfs-valledupar.zip](https://github.com/ColombiaTransit/gtfs-valledupar/releases/latest/download/gtfs-valledupar.zip) |
+| Villavicencio | [City buses, also to nearby villages (routes of 2022)](https://github.com/ColombiaTransit/gtfs-villavicencio) \* | [gtfs-villavicencio.zip](https://github.com/ColombiaTransit/gtfs-villavicencio/releases/latest/download/gtfs-villavicencio.zip) |
 | Yopal | [City buses](https://github.com/ColombiaTransit/gtfs-yopal) \* | [gtfs-yopal.zip](https://github.com/ColombiaTransit/gtfs-yopal/releases/latest/download/gtfs-yopal.zip) |
 
 **Barranquilla, Bucaramanga and Cartagena:** use either the combined feed or the separate ones. With both, every trip appears twice. The data of the Barranquilla city buses is for non-commercial use only, with credit to the Área Metropolitana de Barranquilla.
