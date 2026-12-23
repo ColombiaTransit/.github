@@ -8,20 +8,47 @@ This is an independent project, not affiliated with the transport operators or a
 
 ## Feeds
 
-### Published cities
+### Cities
+
+The download links always give the latest version. The release notes of a feed marked \* list its assumptions: some or all of its stops and passing times are estimates.
 
 | City | Covers | Download |
 |---|---|---|
-| Barranquilla | [Transmetro](https://github.com/ColombiaTransit/gtfs-barranquilla) | [Releases](https://github.com/ColombiaTransit/gtfs-barranquilla/releases) |
-| Bogotá | [Official city feed, with improved route shapes](https://github.com/ColombiaTransit/gtfs-bogota) | [Releases](https://github.com/ColombiaTransit/gtfs-bogota/releases) |
+| Armenia | [City buses of TINTO (BASA, Cooburquin and TUCM)](https://github.com/ColombiaTransit/gtfs-armenia) \* | [gtfs-armenia.zip](https://github.com/ColombiaTransit/gtfs-armenia/releases/latest/download/gtfs-armenia.zip) |
+| Barranquilla | [Transmetro and the city buses in one feed](https://github.com/ColombiaTransit/gtfs-barranquilla) \* | [gtfs-barranquilla-metropolitana.zip](https://github.com/ColombiaTransit/gtfs-barranquilla/releases/latest/download/gtfs-barranquilla-metropolitana.zip) |
+| Barranquilla | [Only Transmetro](https://github.com/ColombiaTransit/gtfs-barranquilla) | [gtfs.zip](https://github.com/ColombiaTransit/gtfs-barranquilla/releases/latest/download/gtfs.zip) |
+| Barranquilla | [Only the city buses](https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas) \* | [gtfs-barranquilla-urbanas.zip](https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas/releases/latest/download/gtfs-barranquilla-urbanas.zip) |
+| Bogotá | [Official city feed, with improved route shapes](https://github.com/ColombiaTransit/gtfs-bogota) | [latest_gtfs_pfaedle.zip](https://github.com/ColombiaTransit/gtfs-bogota/releases/latest/download/latest_gtfs_pfaedle.zip) |
 | Bogotá | [Monserrate funicular and cable car](https://github.com/ColombiaTransit/gtfs-bogota-monserrate) | [Releases](https://github.com/ColombiaTransit/gtfs-bogota-monserrate/releases) |
-| Cali | [MIO](https://github.com/ColombiaTransit/gtfs-cali) | [Releases](https://github.com/ColombiaTransit/gtfs-cali/releases) |
+| Bucaramanga | [Metrolínea and the city buses in one feed](https://github.com/ColombiaTransit/Gtfs-Bucaramanga) \* | [gtfs-bucaramanga-metropolitana.zip](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga-metropolitana.zip) |
+| Bucaramanga | [Only Metrolínea](https://github.com/ColombiaTransit/Gtfs-Bucaramanga) \* | [gtfs-bucaramanga.zip](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga.zip) |
+| Bucaramanga | [Only the city buses](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana) \* | [gtfs-bucaramanga-urbana.zip](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana/releases/latest/download/gtfs-bucaramanga-urbana.zip) |
+| Cali | [MIO](https://github.com/ColombiaTransit/gtfs-cali) | [gtfs.zip](https://github.com/ColombiaTransit/gtfs-cali/releases/latest/download/gtfs.zip) |
 | Cartagena | [Transcaribe](https://github.com/ColombiaTransit/gtfs-cartagena) | [Releases](https://github.com/ColombiaTransit/gtfs-cartagena/releases) |
-| Chía | [Auto Servicio Chía](https://github.com/ColombiaTransit/gtfs-bogota-auto-servicio-chia), including routes to Bogotá | [Releases](https://github.com/ColombiaTransit/gtfs-bogota-auto-servicio-chia/releases) |
-| Medellín | [Metro de Medellín](https://github.com/ColombiaTransit/gtfs-medellin) | [Releases](https://github.com/ColombiaTransit/gtfs-medellin/releases) |
-| Medellín | [Urban buses and Metro feeder routes](https://github.com/ColombiaTransit/gtfs-medellin-colectivos) | [Releases](https://github.com/ColombiaTransit/gtfs-medellin-colectivos/releases) |
-| Pereira | [Urban buses (TPC)](https://github.com/ColombiaTransit/gtfs-pereira) | [Releases](https://github.com/ColombiaTransit/gtfs-pereira/releases) |
-| Santa Marta | [Current bus network, plus a separate feed for the planned SETP network](https://github.com/ColombiaTransit/gtfs-santa-marta) (both estimated) | [Releases](https://github.com/ColombiaTransit/gtfs-santa-marta/releases) |
+| Chía | [Auto Servicio Chía, including routes to Bogotá](https://github.com/ColombiaTransit/gtfs-bogota-auto-servicio-chia) | [Releases](https://github.com/ColombiaTransit/gtfs-bogota-auto-servicio-chia/releases) |
+| Cúcuta | [City buses, also to Los Patios, Villa del Rosario and the border towns in Venezuela (incomplete)](https://github.com/ColombiaTransit/gtfs-cucuta) \* | [gtfs-cucuta.zip](https://github.com/ColombiaTransit/gtfs-cucuta/releases/latest/download/gtfs-cucuta.zip) |
+| Duitama and Sogamoso | [City buses](https://github.com/ColombiaTransit/gtfs-duitama-sogamoso) \* | [gtfs-duitama-sogamoso.zip](https://github.com/ColombiaTransit/gtfs-duitama-sogamoso/releases/latest/download/gtfs-duitama-sogamoso.zip) |
+| Ibagué | [City buses of the SETP (TransMusical)](https://github.com/ColombiaTransit/Gtfs-ibaque) \* | [gtfs-ibague.zip](https://github.com/ColombiaTransit/Gtfs-ibaque/releases/latest/download/gtfs-ibague.zip) |
+| Manizales | [Cable Aéreo and the buses of Socobuses (other bus companies are missing)](https://github.com/ColombiaTransit/gtfs-manizales) \* | [gtfs-manizales.zip](https://github.com/ColombiaTransit/gtfs-manizales/releases/latest/download/gtfs-manizales.zip) |
+| Medellín | [Metro de Medellín](https://github.com/ColombiaTransit/gtfs-medellin) | [latest_gtfs_pfaedle.zip](https://github.com/ColombiaTransit/gtfs-medellin/releases/latest/download/latest_gtfs_pfaedle.zip) |
+| Medellín | [City buses and Metro feeder routes](https://github.com/ColombiaTransit/gtfs-medellin-colectivos) | [gtfs-medellin-merged.zip](https://github.com/ColombiaTransit/gtfs-medellin-colectivos/releases/latest/download/gtfs-medellin-merged.zip) |
+| Montería | [City buses of Movisinú](https://github.com/ColombiaTransit/gtfs-monteria) \* | [gtfs-monteria.zip](https://github.com/ColombiaTransit/gtfs-monteria/releases/latest/download/gtfs-monteria.zip) |
+| Neiva | [City buses of MIGO](https://github.com/ColombiaTransit/gtfs-neiva) \* | [gtfs-neiva.zip](https://github.com/ColombiaTransit/gtfs-neiva/releases/latest/download/gtfs-neiva.zip) |
+| Palmira | [Palmibús](https://github.com/ColombiaTransit/gtfs-palmira) \* | [gtfs-palmira.zip](https://github.com/ColombiaTransit/gtfs-palmira/releases/latest/download/gtfs-palmira.zip) |
+| Pasto | [City buses of Avante](https://github.com/ColombiaTransit/gtfs-pasto) \* | [gtfs-pasto.zip](https://github.com/ColombiaTransit/gtfs-pasto/releases/latest/download/gtfs-pasto.zip) |
+| Pereira | [Megabús, Megacable and the city buses](https://github.com/ColombiaTransit/gtfs-pereira) \* | [gtfs-pereira.zip](https://github.com/ColombiaTransit/gtfs-pereira/releases/latest/download/gtfs-pereira.zip) |
+| Popayán | [City buses (routes and headways of 2022)](https://github.com/ColombiaTransit/gtfs-popayan) \* | [gtfs-popayan.zip](https://github.com/ColombiaTransit/gtfs-popayan/releases/latest/download/gtfs-popayan.zip) |
+| Riohacha | [City buses of TransPadilla](https://github.com/ColombiaTransit/gtfs-riohacha) \* | [gtfs-riohacha.zip](https://github.com/ColombiaTransit/gtfs-riohacha/releases/latest/download/gtfs-riohacha.zip) |
+| San Gil | [City buses](https://github.com/ColombiaTransit/gtfs-san-gil) \* | [gtfs-san-gil.zip](https://github.com/ColombiaTransit/gtfs-san-gil/releases/latest/download/gtfs-san-gil.zip) |
+| Santa Marta | [City buses that run now](https://github.com/ColombiaTransit/gtfs-santa-marta) \* | [gtfs-santa-marta.zip](https://github.com/ColombiaTransit/gtfs-santa-marta/releases/latest/download/gtfs-santa-marta.zip) |
+| Sincelejo | [Ruta del Corazón Verde](https://github.com/ColombiaTransit/gtfs-sincelejo) \* | [gtfs-sincelejo.zip](https://github.com/ColombiaTransit/gtfs-sincelejo/releases/latest/download/gtfs-sincelejo.zip) |
+| Tunja | [City buses of Mi Ruta](https://github.com/ColombiaTransit/gtfs-tunja) \* | [gtfs-tunja.zip](https://github.com/ColombiaTransit/gtfs-tunja/releases/latest/download/gtfs-tunja.zip) |
+| Valledupar | [City buses of SIVA](https://github.com/ColombiaTransit/gtfs-valledupar) \* | [gtfs-valledupar.zip](https://github.com/ColombiaTransit/gtfs-valledupar/releases/latest/download/gtfs-valledupar.zip) |
+| Yopal | [City buses](https://github.com/ColombiaTransit/gtfs-yopal) \* | [gtfs-yopal.zip](https://github.com/ColombiaTransit/gtfs-yopal/releases/latest/download/gtfs-yopal.zip) |
+
+**Barranquilla and Bucaramanga:** use either the combined feed or the separate ones. With both, every trip appears twice. The data of the Barranquilla city buses is for non-commercial use only, with credit to the Área Metropolitana de Barranquilla.
+
+**Santa Marta:** the same release also has `gtfs-santa-marta-planned.zip`, the planned network. We found no sign that it is running yet, so do not use it for passenger information.
 
 ### Nationwide
 
@@ -37,8 +64,8 @@ This is an independent project, not affiliated with the transport operators or a
 
 These are drafts or research. **Do not use them for passenger information.**
 
-- **Preview available:** [Armenia](https://github.com/ColombiaTransit/gtfs-armenia), [Bogotá airport shuttle](https://github.com/ColombiaTransit/gtfs-bogota-opain-shuttle), [Bucaramanga urban buses](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana), [Ibagué](https://github.com/ColombiaTransit/Gtfs-ibaque), [Manizales](https://github.com/ColombiaTransit/gtfs-manizales), [Montería](https://github.com/ColombiaTransit/gtfs-monteria), [Neiva](https://github.com/ColombiaTransit/gtfs-neiva), [Pasto](https://github.com/ColombiaTransit/gtfs-pasto), [Popayán](https://github.com/ColombiaTransit/gtfs-popayan) (historical, 2022), [San Gil](https://github.com/ColombiaTransit/gtfs-san-gil), [Tunja](https://github.com/ColombiaTransit/gtfs-tunja), [Valledupar](https://github.com/ColombiaTransit/gtfs-valledupar), [Yopal](https://github.com/ColombiaTransit/gtfs-yopal)
-- **Research:** [Barranquilla urban buses](https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas), [Barranquilla RíoBus](https://github.com/ColombiaTransit/gtfs-barranquilla-riobus), [Bucaramanga Metrolínea](https://github.com/ColombiaTransit/Gtfs-Bucaramanga), [Cúcuta](https://github.com/ColombiaTransit/gtfs-cucuta), [Duitama and Sogamoso](https://github.com/ColombiaTransit/gtfs-duitama-sogamoso), [Riohacha](https://github.com/ColombiaTransit/gtfs-riohacha), [jeeps, chivas and other mixed rural transport](https://github.com/ColombiaTransit/gtfs-colombia-transporte-mixto)
+- **Preview available:** [Bogotá airport shuttle](https://github.com/ColombiaTransit/gtfs-bogota-opain-shuttle)
+- **Research:** [Barranquilla RíoBus](https://github.com/ColombiaTransit/gtfs-barranquilla-riobus), [jeeps, chivas and other mixed rural transport](https://github.com/ColombiaTransit/gtfs-colombia-transporte-mixto)
 
 ## Shared data
 
